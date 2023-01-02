@@ -4,5 +4,5 @@
 * [系統式列舉](https://github.com/yumao57/alg111a/wiki/%E7%B3%BB%E7%B5%B1%E5%BC%8F%E5%88%97%E8%88%89)
 * [隨機式列舉](https://github.com/yumao57/alg111a/wiki/%E9%9A%A8%E6%A9%9F%E5%BC%8F%E5%88%97%E8%88%89)
 
-## [期中專案]()
+## [期中專案](https://github.com/yumao57/alg111a/wiki/%E6%9C%9F%E4%B8%AD%E5%B0%88%E6%A1%88)
 
